@@ -1,0 +1,11 @@
+*.key
+*.dpapi
+*.secret
+.env*
+*.log
+settings.json
+__pycache__/
+*.pyc
+.dh-visuals/
+dist/
+.DS_Store
